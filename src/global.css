@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+*{
+    font-family: Roboto;
+}
+
+h1{
+    font-size: 30px;
+}
+
+h2{
+    font-size: 24px
+}
+
+.content{
+    background-color: #EFEFEF;
+    color: #707070;
+    margin-top: 0px;
+    padding: 10px;
+    min-height: 580px;
+}

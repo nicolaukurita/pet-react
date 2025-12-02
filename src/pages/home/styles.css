@@ -1,0 +1,17 @@
+.form-item{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: aqua;
+}
+input{
+    margin: 5px;
+}
+div.div-item{
+    display: contents;
+/*    grid-column: span 2;*/
+    padding: 15px;
+    background-color: blue;
+}
+label{
+    background-color: yellow;
+}
